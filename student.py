@@ -1,0 +1,1 @@
+print("name:jaccob\n age:19")
